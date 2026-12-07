@@ -1,11 +1,32 @@
-<div align="center">
+# FLOWZEN
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**Work Smarter. Flow Better.**
 
-  <h1>Built with AI Studio</h2>
+FLOWZEN is a workspace-based Project Management & Team Collaboration platform built with **Laravel + Inertia.js + React + TypeScript + Tailwind CSS v4 + MySQL**.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Architecture
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- **Backend:** Laravel 12 (Eloquent ORM, Policies, Form Requests, Actions, Services, Reverb)
+- **Frontend:** React 19 + TypeScript + Inertia.js + Tailwind CSS v4 + shadcn/ui + Lucide Icons
+- **Database:** MySQL (migrations & seeders in `database/`)
+- **Localization:** Bahasa Indonesia (default) & English (`lang/` and `resources/js/locales/`)
 
-</div>
+## Local Setup
+
+```bash
+cp .env.example .env
+composer install
+php artisan key:generate
+php artisan migrate --seed
+php artisan storage:link
+npm install
+npm run dev
+```
+
+## Testing & Verification
+
+```bash
+npm run lint
+npm run build
+php artisan test
+```

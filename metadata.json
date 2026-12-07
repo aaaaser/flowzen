@@ -1,0 +1,6 @@
+{
+  "name": "FLOWZEN",
+  "description": "Work Smarter. Flow Better. Platform manajemen proyek dan kolaborasi tim modern untuk mengelola workspace, proyek, tugas, dan progres kerja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
